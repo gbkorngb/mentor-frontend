@@ -1,0 +1,86 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: 'figtree', sans-serif;
+    font-size: 16px;
+    background-color: hsl(47, 88%, 63%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+}
+.card{
+    background-color: hsl(0, 0%, 100%);
+    padding: 16px;
+    max-width: 320px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+
+}
+.card img{
+    width: 100%;
+    border-radius: 15px;
+    margin-bottom: 16px;
+}
+.content{
+    padding: 16px;
+    text-align: center;
+
+}
+.content .categoria{
+    display: inline-block;
+    font-size: 14px;
+    color: hsl(0, 0%, 7%);
+    background-color: hsl(47, 88%, 63%);
+    padding: 4px 8px;
+    border-radius: 6px;
+    margin-bottom: 10px;
+
+}
+.content .date{
+    color: hsl(0, 0%, 7%);
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+.content .titulo{
+    color: hsl(0, 0%, 7%);
+    font-size: 20px;
+    transition: color 0.5s;
+}
+.content .titulo:hover{
+    color: hsl(47, 88%, 63%);
+    cursor: pointer;
+}
+.content .descripcion{
+    color: hsl(0, 0%, 7%);
+    line-height: 1.4;
+    margin-bottom: 16px;
+
+}
+.author{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+}
+.author img{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+@media (min-width: 3000px) {
+    .card{
+        max-width: 600px;
+        text-align: left;
+        
+    }
+    .content {
+        text-align: left;
+    }
+    
+}
